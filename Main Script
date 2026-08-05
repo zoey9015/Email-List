@@ -1,4 +1,4 @@
-EMAILRECIPIANT = "zoey9015@gmail.com";
+EMAILRECIPIANT = "";
 
 
 function agendaEmail() {

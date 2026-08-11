@@ -120,7 +120,8 @@ function agendaEmail() {
     
      var message = eventsFurtherMessage ;
    
-  } {
+  } 
+  }else{
     message += '<p>Nothing on any of your calendars this week.</p>';
   }
 
@@ -131,4 +132,4 @@ function agendaEmail() {
   MailApp.sendEmail(EMAILRECIPIANT, "Events this week", message, {htmlBody: message});
  
  
-}}
+  }
